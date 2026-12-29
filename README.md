@@ -21,7 +21,7 @@ Given a ticker and a minimum gap threshold, what usually happens next: continuat
 
 ## Data behavior
 
-The prototype attempts to load market history through the Yahoo Finance adapter. If that request is unavailable in the browser, it falls back to clearly identifiable generated data so the interface remains testable. Results based on fallback data are demonstrations, not investment evidence.
+The prototype attempts to load daily market history through Yahoo Finance. When the request fails, it generates demonstration data with non-seeded random values. Real and generated results are not tracked with reliable per-chart provenance yet. **All charts must therefore be treated as demonstration/experimental output, not validated historical market statistics.** Daily data use the prior close as a proxy for the gap reference and do not provide actual pre-market or intraday timing. Some metrics (including market cap) are placeholders.
 
 ## Run locally
 
@@ -41,9 +41,11 @@ npm run build
 - React, TypeScript and Vite;
 - Recharts for visualization;
 - Tailwind CSS and Radix UI for the interface;
-- modular data adapters with a deterministic fallback dataset.
+- modular data adapters with a generated, non-deterministic fallback dataset.
 
 ## Current limitations
+
+- The interface is a visualization prototype; the December 2026 audit built it successfully with `npm ci` and `npm run build`, but did not validate the accuracy of its financial statistics.
 
 - This is an exploratory front-end prototype, not a trading system.
 - Browser access to third-party market-data endpoints may be restricted by CORS or rate limits.
@@ -57,6 +59,12 @@ npm run build
 - persist raw observations and calculation metadata;
 - add sample size and confidence intervals to every result;
 - add unit tests for gap classification and statistic calculations;
-- separate real and demonstration data visually in every chart.
+- add explicit source provenance and completely separate market data from generated examples in every chart.
 
 > Educational project only. Nothing in this repository is financial advice.
+
+## Author
+
+**Ignacio Díaz Guidet** — Junior Data Analyst · visual analytics
+
+[LinkedIn](https://www.linkedin.com/in/nachodiazg/) · [Portfolio](https://github.com/Nchodiaz)
