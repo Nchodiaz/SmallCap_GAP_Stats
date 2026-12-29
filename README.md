@@ -65,6 +65,6 @@ npm run build
 
 ## Author
 
-**Ignacio Díaz Guidet** — Junior Data Analyst · visual analytics
+**Ignacio Díaz Guidet** — Data Analyst · visual analytics
 
 [LinkedIn](https://www.linkedin.com/in/nachodiazg/) · [Portfolio](https://github.com/Nchodiaz)
